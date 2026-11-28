@@ -18,5 +18,29 @@
   {
     "nome": "Cucine a domicilio",
     "descrizione": "Una guida per ogni cucina: pizza, piadine, hamburger, pesce, kebab e altre."
+  },
+  {
+    "nome": "Asporto a Mentana",
+    "descrizione": "Cosa ordinare e come farsi portare il cibo da asporto a Mentana (CAP 00013)."
+  },
+  {
+    "nome": "Asporto a Tor Lupara",
+    "descrizione": "Cosa ordinare e come farsi portare il cibo da asporto a Tor Lupara (CAP 00013)."
+  },
+  {
+    "nome": "Asporto a Fonte Nuova",
+    "descrizione": "Cosa ordinare e come farsi portare il cibo da asporto a Fonte Nuova (CAP 00013)."
+  },
+  {
+    "nome": "Asporto a Santa Lucia",
+    "descrizione": "Cosa ordinare e come farsi portare il cibo da asporto a Santa Lucia (CAP 00013)."
+  },
+  {
+    "nome": "Asporto a Monterotondo",
+    "descrizione": "Cosa ordinare e come farsi portare il cibo da asporto a Monterotondo (CAP 00015)."
+  },
+  {
+    "nome": "Asporto a Monterotondo Scalo",
+    "descrizione": "Cosa ordinare e come farsi portare il cibo da asporto a Monterotondo Scalo (CAP 00015)."
   }
 ]
