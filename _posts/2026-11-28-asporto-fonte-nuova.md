@@ -32,3 +32,10 @@ Pizza, piadine e wrap, primi da forno, hamburger, panini e schiacciate, pollo e 
 - [Pranzo della domenica a domicilio a Fonte Nuova]({{ '/blog/asporto-a-fonte-nuova/pranzo-della-domenica-fonte-nuova/' | relative_url }})
 - [Pausa pranzo a domicilio a Fonte Nuova]({{ '/blog/asporto-a-fonte-nuova/pausa-pranzo-fonte-nuova/' | relative_url }})
 - [Tutti gli articoli per Fonte Nuova]({{ '/blog/asporto-a-fonte-nuova/' | relative_url }})
+
+## Altre cene a Fonte Nuova
+- [Cena a domicilio a Fonte Nuova]({{ '/blog/asporto-a-fonte-nuova/cena-a-domicilio-fonte-nuova/' | relative_url }})
+- [Cena del sabato sera a Fonte Nuova]({{ '/blog/asporto-a-fonte-nuova/cena-del-sabato-sera-fonte-nuova/' | relative_url }})
+- [Cena con i bambini a Fonte Nuova]({{ '/blog/asporto-a-fonte-nuova/cena-con-i-bambini-fonte-nuova/' | relative_url }})
+- [Cena tra amici a Fonte Nuova]({{ '/blog/asporto-a-fonte-nuova/cena-tra-amici-fonte-nuova/' | relative_url }})
+- [Cosa mangiare stasera a Fonte Nuova]({{ '/blog/asporto-a-fonte-nuova/cosa-mangiare-stasera-fonte-nuova/' | relative_url }})
