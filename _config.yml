@@ -42,9 +42,9 @@ search: true
 
 # SEO globale
 author:
-  name: "Nome autore"
-  avatar: "/assets/images/autore-segnaposto.svg"
-  bio: "Scrivi qui una breve presentazione dell'autore o del sito: chi sei, di cosa ti occupi e come contattarti."
+  name: "Forno e Forchetta"
+  avatar: "/assets/images/favicon-192.png"
+  bio: "Tredici cucine, un solo carrello: pizza, piadine, primi, hamburger, pesce e molto altro. Consegniamo a Mentana, Tor Lupara, Fonte Nuova, Santa Lucia, Monterotondo e Monterotondo Scalo."
   links:
     - label: "Contatti"
       icon: "fas fa-fw fa-envelope"
