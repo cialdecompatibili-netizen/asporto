@@ -4,6 +4,9 @@ layout: single
 classes: wide
 author_profile: false
 title: Negozio
+seo_title: "Ordina cibo da asporto a Monterotondo e Mentana"
+seo_title_exact: true
+seo_description: "Scegli tra dodici cucine e ordina online cibo da asporto con consegna a Mentana, Fonte Nuova, Tor Lupara, Santa Lucia e Monterotondo."
 permalink: /negozio/
 description: Scegli i prodotti, indica la quantità e aggiungili al carrello.
 ecommerce: true
