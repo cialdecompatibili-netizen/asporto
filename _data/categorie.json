@@ -10,5 +10,13 @@
   {
     "nome": "Consegna a domicilio",
     "descrizione": "Dove ordinare cibo da asporto e farselo portare a casa nei comuni serviti."
+  },
+  {
+    "nome": "Guide all'ordine",
+    "descrizione": "Come e dove ordinare cibo da asporto, cosa scegliere per ogni occasione."
+  },
+  {
+    "nome": "Cucine a domicilio",
+    "descrizione": "Una guida per ogni cucina: pizza, piadine, hamburger, pesce, kebab e altre."
   }
 ]
