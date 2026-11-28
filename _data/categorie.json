@@ -6,5 +6,9 @@
   {
     "nome": "Cucina romana",
     "descrizione": "Piatti della tradizione romana e cosa si ordina di più a domicilio."
+  },
+  {
+    "nome": "Consegna a domicilio",
+    "descrizione": "Dove ordinare cibo da asporto e farselo portare a casa nei comuni serviti."
   }
 ]

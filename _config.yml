@@ -33,7 +33,7 @@ related_posts: 3
 # Il sito impagina con assets/js/paginazione.js (attributo data-per). Valori dell'admin: 10, 20, 50, 100, 200, 500.
 per_page: 20
 email: ""
-description: "Ordina online cibo da asporto con consegna a Mentana, Tor Lupara, Fonte Nuova, Santa Lucia, Monterotondo e Monterotondo Scalo. Dodici cucine, ognuna con il suo menu."
+description: "Ordina online cibo da asporto con consegna a Mentana, Tor Lupara, Fonte Nuova, Santa Lucia, Monterotondo e Monterotondo Scalo. Tredici cucine, ognuna con il suo menu."
 
 # --- TEMA (Minimal Mistakes, caricato da remoto) ----------------------------------------
 # I COLORI veri del sito NON stanno qui ma in _data/tema.json (accento, menu, testo).

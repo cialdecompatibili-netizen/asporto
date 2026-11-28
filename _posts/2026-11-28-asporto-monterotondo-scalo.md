@@ -1,0 +1,28 @@
+---
+layout: single
+ref: asporto-monterotondo-scalo
+title: "Cibo da asporto a Monterotondo Scalo: ordina e ricevi a casa"
+date: 2026-11-28
+permalink: /blog/consegna-a-domicilio/asporto-monterotondo-scalo/
+excerpt: "A Monterotondo Scalo ordini online e ricevi a casa, anche per il pranzo di lavoro."
+description: "Asporto e consegna a Monterotondo Scalo: tredici cucine, ordine online, CAP 00015."
+header:
+  teaser: /assets/images/blog/asporto-monterotondo-scalo.webp
+categories:
+  - Consegna a domicilio
+---
+
+Se vivi a Monterotondo Scalo e hai voglia di mangiare fuori senza uscire di casa, la risposta è ordinare online. Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e a Monterotondo Scalo (CAP 00015).
+
+## Come funziona
+1. Apri il [negozio]({{ '/negozio/' | relative_url }}) e scegli tra le cucine disponibili.
+2. Aggiungi al carrello i piatti, anche di cucine diverse.
+3. Inserisci l'indirizzo a Monterotondo Scalo (CAP 00015) e conferma l'ordine.
+
+## Cosa ordinare
+Per il pranzo da lavoro ci sono i menu ufficio, le insalatone, le monoporzioni e l'abbonamento a 5 pranzi. La sera, pizza, piadine e panini.
+
+## Le cucine
+Pizza, piadine e wrap, primi da forno, hamburger, panini e schiacciate, pollo e rosticceria, fritti, cucina asiatica, kebab, pranzo da lavoro, bowl e poke, pasta fresca, pesce, cucina romana e dolci. Ogni cucina ha il suo menu con ingredienti e allergeni indicati.
+
+*Verifica sempre nel carrello che il tuo indirizzo sia tra le zone servite.*
