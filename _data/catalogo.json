@@ -9079,6 +9079,196 @@
           "descrizione_completa": "Smoked salmon, cream cheese, fresh rocket and a touch of lemon in a crisp, soft schiacciata."
         }
       }
+    },
+    {
+      "tipo": "fisico",
+      "id": "penne-all-arrabbiata",
+      "nome": "Penne all'arrabbiata",
+      "categoria": "italiana",
+      "prezzo_centesimi": 65000,
+      "descrizione": "Penne con sugo di pomodoro e peperoncino.",
+      "descrizione_completa": "Penne con sugo di pomodoro e peperoncino.",
+      "immagine": "assets/images/prodotti/penne-all-arrabbiata.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Penne arrabbiata",
+          "descrizione": "Penne with tomato and chili sauce.",
+          "descrizione_completa": "Penne with tomato and chili sauce."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "pasta-alla-norma",
+      "nome": "Pasta alla Norma",
+      "categoria": "italiana",
+      "prezzo_centesimi": 70000,
+      "descrizione": "Pasta con pomodoro, melanzane fritte e ricotta salata.",
+      "descrizione_completa": "Pasta con pomodoro, melanzane fritte e ricotta salata.",
+      "immagine": "assets/images/prodotti/pasta-alla-norma.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Pasta alla Norma",
+          "descrizione": "Pasta with tomato, fried aubergine and salted ricotta.",
+          "descrizione_completa": "Pasta with tomato, fried aubergine and salted ricotta."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "risotto-ai-funghi",
+      "nome": "Risotto ai funghi",
+      "categoria": "italiana",
+      "prezzo_centesimi": 75000,
+      "descrizione": "Risotto cremoso con funghi champignon e prezzemolo.",
+      "descrizione_completa": "Risotto cremoso con funghi champignon e prezzemolo.",
+      "immagine": "assets/images/prodotti/risotto-ai-funghi.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Mushroom risotto",
+          "descrizione": "Creamy risotto with mushrooms and parsley.",
+          "descrizione_completa": "Creamy risotto with mushrooms and parsley."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "spaghetti-alla-puttanesca",
+      "nome": "Spaghetti alla puttanesca",
+      "categoria": "italiana",
+      "prezzo_centesimi": 70000,
+      "descrizione": "Spaghetti con pomodoro, olive, capperi e acciughe.",
+      "descrizione_completa": "Spaghetti con pomodoro, olive, capperi e acciughe.",
+      "immagine": "assets/images/prodotti/spaghetti-alla-puttanesca.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Spaghetti alla puttanesca",
+          "descrizione": "Spaghetti with tomato, olives, capers and anchovies.",
+          "descrizione_completa": "Spaghetti with tomato, olives, capers and anchovies."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "insalata-di-rucola-e-grana",
+      "nome": "Insalata di rucola e grana",
+      "categoria": "contorni",
+      "prezzo_centesimi": 50000,
+      "descrizione": "Rucola fresca con scaglie di grana e olio.",
+      "descrizione_completa": "Rucola fresca con scaglie di grana e olio.",
+      "immagine": "assets/images/prodotti/insalata-di-rucola-e-grana.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Rocket and parmesan salad",
+          "descrizione": "Fresh rocket with parmesan shavings and olive oil.",
+          "descrizione_completa": "Fresh rocket with parmesan shavings and olive oil."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "zucchine-grigliate",
+      "nome": "Zucchine grigliate",
+      "categoria": "contorni",
+      "prezzo_centesimi": 50000,
+      "descrizione": "Zucchine alla griglia con olio e menta.",
+      "descrizione_completa": "Zucchine alla griglia con olio e menta.",
+      "immagine": "assets/images/prodotti/zucchine-grigliate.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Grilled zucchini",
+          "descrizione": "Grilled zucchini with olive oil and mint.",
+          "descrizione_completa": "Grilled zucchini with olive oil and mint."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "panino-prosciutto-crudo-e-rucola",
+      "nome": "Panino prosciutto crudo e rucola",
+      "categoria": "panini-classici",
+      "prezzo_centesimi": 55000,
+      "descrizione": "Prosciutto crudo, rucola e olio.",
+      "descrizione_completa": "Prosciutto crudo, rucola e olio.",
+      "immagine": "assets/images/prodotti/panino-prosciutto-crudo-e-rucola.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Prosciutto and rocket sandwich",
+          "descrizione": "Cured ham, rocket and olive oil.",
+          "descrizione_completa": "Cured ham, rocket and olive oil."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "panino-frittata-e-pomodoro",
+      "nome": "Panino frittata e pomodoro",
+      "categoria": "panini-classici",
+      "prezzo_centesimi": 45000,
+      "descrizione": "Frittata, pomodoro e insalata.",
+      "descrizione_completa": "Frittata, pomodoro e insalata.",
+      "immagine": "assets/images/prodotti/panino-frittata-e-pomodoro.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Omelette and tomato sandwich",
+          "descrizione": "Omelette, tomato and lettuce.",
+          "descrizione_completa": "Omelette, tomato and lettuce."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "torta-di-mele-fetta",
+      "nome": "Torta di mele (fetta)",
+      "categoria": "dolci",
+      "prezzo_centesimi": 40000,
+      "descrizione": "Fetta di torta di mele fatta in casa.",
+      "descrizione_completa": "Fetta di torta di mele fatta in casa.",
+      "immagine": "assets/images/prodotti/torta-di-mele-fetta.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Apple cake slice",
+          "descrizione": "Slice of homemade apple cake.",
+          "descrizione_completa": "Slice of homemade apple cake."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "mousse-al-cioccolato",
+      "nome": "Mousse al cioccolato",
+      "categoria": "dolci",
+      "prezzo_centesimi": 40000,
+      "descrizione": "Mousse al cioccolato fondente in coppetta.",
+      "descrizione_completa": "Mousse al cioccolato fondente in coppetta.",
+      "immagine": "assets/images/prodotti/mousse-al-cioccolato.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Chocolate mousse",
+          "descrizione": "Dark chocolate mousse in a cup.",
+          "descrizione_completa": "Dark chocolate mousse in a cup."
+        }
+      }
     }
   ],
   "_nota_pers": "ingredienti[]: {n, a:[allergeni], fisso:true = non rimovibile}; extra[]: {n, p:centesimi, a:[allergeni]}. Allergeni indicativi, da verificare con la cucina."
