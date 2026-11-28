@@ -39,3 +39,6 @@ Pizza, piadine e wrap, primi da forno, hamburger, panini e schiacciate, pollo e 
 - [Cena con i bambini a Mentana]({{ '/blog/asporto-a-mentana/cena-con-i-bambini-mentana/' | relative_url }})
 - [Cena tra amici a Mentana]({{ '/blog/asporto-a-mentana/cena-tra-amici-mentana/' | relative_url }})
 - [Cosa mangiare stasera a Mentana]({{ '/blog/asporto-a-mentana/cosa-mangiare-stasera-mentana/' | relative_url }})
+
+## Feste ed eventi a Mentana
+Per festività ed eventi a Mentana si ordina su ordinazione: guarda [tutte le feste]({{ '/blog/feste-ed-eventi/' | relative_url }}) e scrivici dai [contatti]({{ '/contatti/' | relative_url }}).

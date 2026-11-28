@@ -39,3 +39,6 @@ Pizza, piadine e wrap, primi da forno, hamburger, panini e schiacciate, pollo e 
 - [Cena con i bambini a Tor Lupara]({{ '/blog/asporto-a-tor-lupara/cena-con-i-bambini-tor-lupara/' | relative_url }})
 - [Cena tra amici a Tor Lupara]({{ '/blog/asporto-a-tor-lupara/cena-tra-amici-tor-lupara/' | relative_url }})
 - [Cosa mangiare stasera a Tor Lupara]({{ '/blog/asporto-a-tor-lupara/cosa-mangiare-stasera-tor-lupara/' | relative_url }})
+
+## Feste ed eventi a Tor Lupara
+Per festività ed eventi a Tor Lupara si ordina su ordinazione: guarda [tutte le feste]({{ '/blog/feste-ed-eventi/' | relative_url }}) e scrivici dai [contatti]({{ '/contatti/' | relative_url }}).

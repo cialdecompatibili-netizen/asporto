@@ -41,6 +41,11 @@ Gli stili stanno qui dentro in <style> con !important perche' devono vincere sul
 .ps-cats a:hover{color:#168aad}
 .ps-n{color:#9a948a;font-size:.82rem}
 .ps a:focus-visible,.ps button:focus-visible{outline:3px solid #0e9bb5;outline-offset:3px}
+.ps-feste p{margin:0 0 .8rem;font-size:.88rem;line-height:1.6;color:#5b5650}
+.ps-pills{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 .9rem}
+.ps-pill{display:inline-block;padding:.28rem .7rem;border:1px solid #e9e3d9;border-radius:999px;font-size:.78rem;line-height:1.4;color:#141414;text-decoration:none;background:#fff}
+.ps-pill:hover{border-color:#ffd166;color:#168aad}
+.ps-feste .ps-link{margin-right:.9rem}
 @media(max-width:960px){
 .ps{flex:0 0 100%;width:100%;position:static}
 .has-postside > .page__related{flex:0 0 100%;max-width:100%}
@@ -61,6 +66,15 @@ Gli stili stanno qui dentro in <style> con !important perche' devono vincere sul
       {%- if sb.testo != blank %}<p>{{ sb.testo }}</p>{% endif %}
       <a class="ps-link" href="{{ '/azienda/' | relative_url }}">Chi siamo</a>
     </div>
+  </section>
+  {%- endif %}
+  {%- assign fe = site.data.feste -%}
+  {%- if fe and fe.size > 0 %}
+  <section class="ps-card ps-feste">
+    <h2>Feste ed eventi: su ordinazione</h2>
+    <p>Per tutte le festività e gli eventi si ordina in anticipo. Scegli l’occasione e scrivici per confermare data e orario.</p>
+    <div class="ps-pills">{% for f in fe %}<a class="ps-pill" href="{{ f.url | relative_url }}">{{ f.nome }}</a>{% endfor %}</div>
+    <a class="ps-link" href="{{ '/blog/feste-ed-eventi/' | relative_url }}">Tutte le feste</a><a class="ps-link" href="{{ '/contatti/' | relative_url }}">Scrivici</a>
   </section>
   {%- endif %}
 </aside>

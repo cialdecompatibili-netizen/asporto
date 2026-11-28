@@ -39,3 +39,6 @@ Pizza, piadine e wrap, primi da forno, hamburger, panini e schiacciate, pollo e 
 - [Cena con i bambini a Fonte Nuova]({{ '/blog/asporto-a-fonte-nuova/cena-con-i-bambini-fonte-nuova/' | relative_url }})
 - [Cena tra amici a Fonte Nuova]({{ '/blog/asporto-a-fonte-nuova/cena-tra-amici-fonte-nuova/' | relative_url }})
 - [Cosa mangiare stasera a Fonte Nuova]({{ '/blog/asporto-a-fonte-nuova/cosa-mangiare-stasera-fonte-nuova/' | relative_url }})
+
+## Feste ed eventi a Fonte Nuova
+Per festività ed eventi a Fonte Nuova si ordina su ordinazione: guarda [tutte le feste]({{ '/blog/feste-ed-eventi/' | relative_url }}) e scrivici dai [contatti]({{ '/contatti/' | relative_url }}).

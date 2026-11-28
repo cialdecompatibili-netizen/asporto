@@ -39,3 +39,6 @@ Pizza, piadine e wrap, primi da forno, hamburger, panini e schiacciate, pollo e 
 - [Cena con i bambini a Monterotondo]({{ '/blog/asporto-a-monterotondo/cena-con-i-bambini-monterotondo/' | relative_url }})
 - [Cena tra amici a Monterotondo]({{ '/blog/asporto-a-monterotondo/cena-tra-amici-monterotondo/' | relative_url }})
 - [Cosa mangiare stasera a Monterotondo]({{ '/blog/asporto-a-monterotondo/cosa-mangiare-stasera-monterotondo/' | relative_url }})
+
+## Feste ed eventi a Monterotondo
+Per festività ed eventi a Monterotondo si ordina su ordinazione: guarda [tutte le feste]({{ '/blog/feste-ed-eventi/' | relative_url }}) e scrivici dai [contatti]({{ '/contatti/' | relative_url }}).

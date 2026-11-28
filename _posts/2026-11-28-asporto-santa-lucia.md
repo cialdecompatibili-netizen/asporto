@@ -39,3 +39,6 @@ Pizza, piadine e wrap, primi da forno, hamburger, panini e schiacciate, pollo e 
 - [Cena con i bambini a Santa Lucia]({{ '/blog/asporto-a-santa-lucia/cena-con-i-bambini-santa-lucia/' | relative_url }})
 - [Cena tra amici a Santa Lucia]({{ '/blog/asporto-a-santa-lucia/cena-tra-amici-santa-lucia/' | relative_url }})
 - [Cosa mangiare stasera a Santa Lucia]({{ '/blog/asporto-a-santa-lucia/cosa-mangiare-stasera-santa-lucia/' | relative_url }})
+
+## Feste ed eventi a Santa Lucia
+Per festività ed eventi a Santa Lucia si ordina su ordinazione: guarda [tutte le feste]({{ '/blog/feste-ed-eventi/' | relative_url }}) e scrivici dai [contatti]({{ '/contatti/' | relative_url }}).

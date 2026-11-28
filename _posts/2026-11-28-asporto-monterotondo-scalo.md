@@ -39,3 +39,6 @@ Pizza, piadine e wrap, primi da forno, hamburger, panini e schiacciate, pollo e 
 - [Cena con i bambini a Monterotondo Scalo]({{ '/blog/asporto-a-monterotondo-scalo/cena-con-i-bambini-monterotondo-scalo/' | relative_url }})
 - [Cena tra amici a Monterotondo Scalo]({{ '/blog/asporto-a-monterotondo-scalo/cena-tra-amici-monterotondo-scalo/' | relative_url }})
 - [Cosa mangiare stasera a Monterotondo Scalo]({{ '/blog/asporto-a-monterotondo-scalo/cosa-mangiare-stasera-monterotondo-scalo/' | relative_url }})
+
+## Feste ed eventi a Monterotondo Scalo
+Per festività ed eventi a Monterotondo Scalo si ordina su ordinazione: guarda [tutte le feste]({{ '/blog/feste-ed-eventi/' | relative_url }}) e scrivici dai [contatti]({{ '/contatti/' | relative_url }}).
