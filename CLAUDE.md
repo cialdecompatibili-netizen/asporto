@@ -40,6 +40,7 @@ MAI bordi laterali colorati su box, citazioni, avvisi, CTA. Box puliti con sfond
 - Risposte brevissime, modifiche in una sola chiamata.
 
 ## Cose che funzionano
+- SEO locale: in _includes/seo.html il titolo e' seo_title +  -  + dominio; con seo_title_exact: true nel front matter il titolo resta esattamente seo_title (sotto i 60 caratteri, niente dominio). Home, /servizi/ e /negozio/ hanno seo_title e seo_description con le zone servite (Monterotondo, Mentana, Fonte Nuova, Tor Lupara, Santa Lucia). La consegna e' SOLO in CAP 00013 e 00015: non scrivere altre zone.
 - Test senza build locale: simulare la logica JS dell'admin con node + `vm` (stub di `lgText`/`lgCommit` e albero finto) e lanciare `node --check` sul file. Esempio: `claudetemp\test_lingue.js` (clone en -> de rinominato).
 - Rilevare le lingue dalle CARTELLE (non dal config) e normalizzare tutto il resto da li': evita config e cartelle fuori sync.
 - Liquid senza plugin: costruire un array con `split` + `concat` + `uniq` dentro un include che fa solo `assign` (le variabili restano visibili a chi lo include).- Patch su file grandi con CRLF (admin/index.html): script node con `readFileSync`/`replace`/`writeFileSync` su stringhe esatte, mai edit multiriga a mano; poi `node --check` sui .js. Mock del wrapper fetch: `claudetemp\test_lingua_admin.js`.
