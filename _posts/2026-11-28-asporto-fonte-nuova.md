@@ -26,3 +26,9 @@ Se si è in tanti conviene ordinare piatti da condividere: lasagne formato famig
 Pizza, piadine e wrap, primi da forno, hamburger, panini e schiacciate, pollo e rosticceria, fritti, cucina asiatica, kebab, pranzo da lavoro, bowl e poke, pasta fresca, pesce, cucina romana e dolci. Ogni cucina ha il suo menu con ingredienti e allergeni indicati.
 
 *Verifica sempre nel carrello che il tuo indirizzo sia tra le zone servite.*
+
+## Altre idee a Fonte Nuova
+- [Cosa mangiare stasera a Fonte Nuova]({{ '/blog/asporto-a-fonte-nuova/cosa-mangiare-stasera-fonte-nuova/' | relative_url }})
+- [Pranzo della domenica a domicilio a Fonte Nuova]({{ '/blog/asporto-a-fonte-nuova/pranzo-della-domenica-fonte-nuova/' | relative_url }})
+- [Pausa pranzo a domicilio a Fonte Nuova]({{ '/blog/asporto-a-fonte-nuova/pausa-pranzo-fonte-nuova/' | relative_url }})
+- [Tutti gli articoli per Fonte Nuova]({{ '/blog/asporto-a-fonte-nuova/' | relative_url }})

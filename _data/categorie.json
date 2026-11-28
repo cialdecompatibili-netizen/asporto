@@ -98,5 +98,21 @@
   {
     "nome": "Cucina italiana",
     "descrizione": "Guide, idee e consigli su: cucina italiana a domicilio."
+  },
+  {
+    "nome": "Cosa mangiare stasera",
+    "descrizione": "Idee e guide su: cosa mangiare stasera, con consegna a domicilio."
+  },
+  {
+    "nome": "Pausa pranzo",
+    "descrizione": "Idee e guide su: pausa pranzo, con consegna a domicilio."
+  },
+  {
+    "nome": "Pranzo della domenica",
+    "descrizione": "Idee e guide su: pranzo della domenica, con consegna a domicilio."
+  },
+  {
+    "nome": "Occasioni e feste",
+    "descrizione": "Idee e guide su: occasioni e feste, con consegna a domicilio."
   }
 ]
