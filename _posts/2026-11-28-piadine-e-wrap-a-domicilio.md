@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/piadine-e-wrap-a-domicilio.webp
 categories:
   - Cucine a domicilio
+  - Piadine e wrap
 ---
 
 Piadine e wrap sono il pasto veloce per eccellenza: si mangiano con le mani e si adattano a ogni gusto.
@@ -28,3 +29,5 @@ C'è anche l'opzione vegetariana con hummus e zucchine. Per un pasto completo sc
 Vedi tutto il menu: [Piadine e wrap]({{ '/negozio/categoria/piadine-wrap/' | relative_url }}).
 
 Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).
+
+**Tutti gli articoli su piadine e wrap:** [Piadine e wrap]({{ '/blog/piadine-e-wrap/' | relative_url }}).

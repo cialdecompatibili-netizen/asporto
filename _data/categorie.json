@@ -42,5 +42,61 @@
   {
     "nome": "Asporto a Monterotondo Scalo",
     "descrizione": "Cosa ordinare e come farsi portare il cibo da asporto a Monterotondo Scalo (CAP 00015)."
+  },
+  {
+    "nome": "Pizza",
+    "descrizione": "Guide, idee e consigli su: pizza a domicilio."
+  },
+  {
+    "nome": "Piadine e wrap",
+    "descrizione": "Guide, idee e consigli su: piadine e wrap a domicilio."
+  },
+  {
+    "nome": "Primi da forno",
+    "descrizione": "Guide, idee e consigli su: primi da forno a domicilio."
+  },
+  {
+    "nome": "Hamburger",
+    "descrizione": "Guide, idee e consigli su: hamburger a domicilio."
+  },
+  {
+    "nome": "Panini e schiacciate",
+    "descrizione": "Guide, idee e consigli su: panini e schiacciate a domicilio."
+  },
+  {
+    "nome": "Pollo e rosticceria",
+    "descrizione": "Guide, idee e consigli su: pollo e rosticceria a domicilio."
+  },
+  {
+    "nome": "Fritti e street food",
+    "descrizione": "Guide, idee e consigli su: fritti e street food a domicilio."
+  },
+  {
+    "nome": "Cucina asiatica",
+    "descrizione": "Guide, idee e consigli su: cucina asiatica a domicilio."
+  },
+  {
+    "nome": "Kebab",
+    "descrizione": "Guide, idee e consigli su: kebab a domicilio."
+  },
+  {
+    "nome": "Bowl e poke",
+    "descrizione": "Guide, idee e consigli su: bowl e poke a domicilio."
+  },
+  {
+    "nome": "Pasta fresca",
+    "descrizione": "Guide, idee e consigli su: pasta fresca a domicilio."
+  },
+  {
+    "nome": "Dolci",
+    "descrizione": "Guide, idee e consigli su: dolci a domicilio."
+  },
+  {
+    "nome": "Pesce",
+    "descrizione": "Guide, idee e consigli su: pesce a domicilio."
+  },
+  {
+    "nome": "Cucina italiana",
+    "descrizione": "Guide, idee e consigli su: cucina italiana a domicilio."
   }
 ]

@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/cucina-asiatica-a-domicilio.webp
 categories:
   - Asporto a Tor Lupara
+  - Cucina asiatica
 ---
 
 A Tor Lupara basta un ordine online per avere tutto a casa, senza spostare la macchina. Gyoza, noodles, bao e ramen per una serata diversa dal solito.
@@ -31,3 +32,5 @@ Apri il [negozio]({{ '/negozio/' | relative_url }}), aggiungi i piatti al carrel
 - Altre idee a Tor Lupara: [Piadine e wrap]({{ '/blog/asporto-a-tor-lupara/piadine-da-asporto-tor-lupara/' | relative_url }}) · [Bowl e poke]({{ '/blog/asporto-a-tor-lupara/poke-da-asporto-tor-lupara/' | relative_url }})
 
 *Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).*
+
+**Tutti gli articoli su cucina asiatica:** [Cucina asiatica]({{ '/blog/cucina-asiatica/' | relative_url }}).

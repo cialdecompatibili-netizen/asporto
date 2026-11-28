@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/piadine-e-wrap-a-domicilio.webp
 categories:
   - Asporto a Mentana
+  - Piadine e wrap
 ---
 
 Se abiti a Mentana o ci lavori, non serve uscire: l'ordine arriva alla tua porta. Piadine e wrap salati e dolci, da mangiare con le mani e senza fretta.
@@ -31,3 +32,5 @@ Apri il [negozio]({{ '/negozio/' | relative_url }}), aggiungi i piatti al carrel
 - Altre idee a Mentana: [Hamburger]({{ '/blog/asporto-a-mentana/hamburger-da-asporto-mentana/' | relative_url }}) · [Fritti e street food]({{ '/blog/asporto-a-mentana/fritti-da-asporto-mentana/' | relative_url }})
 
 *Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).*
+
+**Tutti gli articoli su piadine e wrap:** [Piadine e wrap]({{ '/blog/piadine-e-wrap/' | relative_url }}).

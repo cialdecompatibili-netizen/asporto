@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/pesce-a-domicilio.webp
 categories:
   - Cucine a domicilio
+  - Pesce
 ---
 
 Dalla frittura agli spaghetti allo scoglio: il pesce a casa senza pulirlo né cucinarlo.
@@ -28,3 +29,5 @@ Per una cena a due scegli la cena di pesce, per un'occasione informale il box fr
 Vedi tutto il menu: [Pesce]({{ '/negozio/categoria/pesce/' | relative_url }}).
 
 Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).
+
+**Tutti gli articoli su pesce:** [Pesce]({{ '/blog/pesce/' | relative_url }}).

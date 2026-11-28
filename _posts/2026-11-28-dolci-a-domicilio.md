@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/dolci-a-domicilio.webp
 categories:
   - Cucine a domicilio
+  - Dolci
 ---
 
 Per chiudere in bellezza: dolci monoporzione e dessert da dividere, consegnati insieme alla cena.
@@ -28,3 +29,5 @@ Aggiungi un dolce all'ordine principale: ricevi tutto in una sola consegna.
 Vedi tutto il menu: [Dolci]({{ '/negozio/categoria/dolci/' | relative_url }}).
 
 Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).
+
+**Tutti gli articoli su dolci:** [Dolci]({{ '/blog/dolci/' | relative_url }}).

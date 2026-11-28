@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/fritti-e-street-food-a-domicilio.webp
 categories:
   - Asporto a Monterotondo
+  - Fritti e street food
 ---
 
 A Monterotondo scegli dal telefono e ricevi a casa, senza giri tra i locali. Supplì, arancini e olive ascolane da dividere come antipasto o come cena.
@@ -31,3 +32,5 @@ Apri il [negozio]({{ '/negozio/' | relative_url }}), aggiungi i piatti al carrel
 - Altre idee a Monterotondo: [Panini e schiacciate]({{ '/blog/asporto-a-monterotondo/panini-da-asporto-monterotondo/' | relative_url }}) · [Hamburger]({{ '/blog/asporto-a-monterotondo/hamburger-da-asporto-monterotondo/' | relative_url }})
 
 *Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).*
+
+**Tutti gli articoli su fritti e street food:** [Fritti e street food]({{ '/blog/fritti-e-street-food/' | relative_url }}).

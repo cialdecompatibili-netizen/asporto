@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/kebab-a-domicilio.webp
 categories:
   - Asporto a Monterotondo
+  - Kebab
 ---
 
 A Monterotondo scegli dal telefono e ricevi a casa, senza giri tra i locali. Il kebab in tre versioni, più l'opzione vegetariana con il falafel.
@@ -31,3 +32,5 @@ Apri il [negozio]({{ '/negozio/' | relative_url }}), aggiungi i piatti al carrel
 - Altre idee a Monterotondo: [Pizza]({{ '/blog/asporto-a-monterotondo/pizza-da-asporto-monterotondo/' | relative_url }}) · [Bowl e poke]({{ '/blog/asporto-a-monterotondo/poke-da-asporto-monterotondo/' | relative_url }})
 
 *Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).*
+
+**Tutti gli articoli su kebab:** [Kebab]({{ '/blog/kebab/' | relative_url }}).

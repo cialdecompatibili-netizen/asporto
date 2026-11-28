@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/fritti-e-street-food-a-domicilio.webp
 categories:
   - Asporto a Santa Lucia
+  - Fritti e street food
 ---
 
 A Santa Lucia l'ordine si fa dal telefono in pochi minuti e si riceve a casa. Supplì, arancini e olive ascolane da dividere come antipasto o come cena.
@@ -31,3 +32,5 @@ Apri il [negozio]({{ '/negozio/' | relative_url }}), aggiungi i piatti al carrel
 - Altre idee a Santa Lucia: [Panini e schiacciate]({{ '/blog/asporto-a-santa-lucia/panini-da-asporto-santa-lucia/' | relative_url }}) · [Hamburger]({{ '/blog/asporto-a-santa-lucia/hamburger-da-asporto-santa-lucia/' | relative_url }})
 
 *Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).*
+
+**Tutti gli articoli su fritti e street food:** [Fritti e street food]({{ '/blog/fritti-e-street-food/' | relative_url }}).

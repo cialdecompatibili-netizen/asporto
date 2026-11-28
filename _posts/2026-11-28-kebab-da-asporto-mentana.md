@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/kebab-a-domicilio.webp
 categories:
   - Asporto a Mentana
+  - Kebab
 ---
 
 Se abiti a Mentana o ci lavori, non serve uscire: l'ordine arriva alla tua porta. Il kebab in tre versioni, più l'opzione vegetariana con il falafel.
@@ -31,3 +32,5 @@ Apri il [negozio]({{ '/negozio/' | relative_url }}), aggiungi i piatti al carrel
 - Altre idee a Mentana: [Pizza]({{ '/blog/asporto-a-mentana/pizza-da-asporto-mentana/' | relative_url }}) · [Bowl e poke]({{ '/blog/asporto-a-mentana/poke-da-asporto-mentana/' | relative_url }})
 
 *Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).*
+
+**Tutti gli articoli su kebab:** [Kebab]({{ '/blog/kebab/' | relative_url }}).

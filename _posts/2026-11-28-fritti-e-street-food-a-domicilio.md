@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/fritti-e-street-food-a-domicilio.webp
 categories:
   - Cucine a domicilio
+  - Fritti e street food
 ---
 
 Il fritto è il piacere veloce: supplì, arancini e olive ascolane da dividere come antipasto o cena.
@@ -28,3 +29,5 @@ Il fritto va mangiato appena arriva: ordinalo insieme al resto della cena per av
 Vedi tutto il menu: [Fritti e street food]({{ '/negozio/categoria/fritti/' | relative_url }}).
 
 Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).
+
+**Tutti gli articoli su fritti e street food:** [Fritti e street food]({{ '/blog/fritti-e-street-food/' | relative_url }}).

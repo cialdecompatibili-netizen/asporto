@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/primi-al-forno-a-domicilio.webp
 categories:
   - Cucine a domicilio
+  - Primi da forno
 ---
 
 Lasagne, cannelloni e parmigiana sono i piatti della domenica a casa, anche quando non hai voglia di cucinare.
@@ -28,3 +29,5 @@ Il formato famiglia è pensato per più persone. Per chi non mangia carne ci son
 Vedi tutto il menu: [Primi da forno]({{ '/negozio/categoria/primi-forno/' | relative_url }}).
 
 Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).
+
+**Tutti gli articoli su primi da forno:** [Primi da forno]({{ '/blog/primi-da-forno/' | relative_url }}).

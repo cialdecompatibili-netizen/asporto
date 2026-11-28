@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/pizza-a-domicilio.webp
 categories:
   - Cucine a domicilio
+  - Pizza
 ---
 
 La pizza è la regina dell'ordine a domicilio. Qui trovi i gusti classici, il calzone e la pizza al taglio.
@@ -28,3 +29,5 @@ Per più persone conviene il menu pizza e bibita. Se vuoi personalizzare, guarda
 Vedi tutto il menu: [Pizza]({{ '/negozio/categoria/pizza/' | relative_url }}).
 
 Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).
+
+**Tutti gli articoli su pizza:** [Pizza]({{ '/blog/pizza/' | relative_url }}).

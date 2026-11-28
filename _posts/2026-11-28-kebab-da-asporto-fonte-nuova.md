@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/kebab-a-domicilio.webp
 categories:
   - Asporto a Fonte Nuova
+  - Kebab
 ---
 
 A Fonte Nuova puoi ordinare da casa, dal lavoro o ritrovarti con gli amici: la consegna arriva all'indirizzo che indichi. Il kebab in tre versioni, più l'opzione vegetariana con il falafel.
@@ -31,3 +32,5 @@ Apri il [negozio]({{ '/negozio/' | relative_url }}), aggiungi i piatti al carrel
 - Altre idee a Fonte Nuova: [Pizza]({{ '/blog/asporto-a-fonte-nuova/pizza-da-asporto-fonte-nuova/' | relative_url }}) · [Bowl e poke]({{ '/blog/asporto-a-fonte-nuova/poke-da-asporto-fonte-nuova/' | relative_url }})
 
 *Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).*
+
+**Tutti gli articoli su kebab:** [Kebab]({{ '/blog/kebab/' | relative_url }}).

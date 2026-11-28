@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/fritti-e-street-food-a-domicilio.webp
 categories:
   - Asporto a Fonte Nuova
+  - Fritti e street food
 ---
 
 A Fonte Nuova puoi ordinare da casa, dal lavoro o ritrovarti con gli amici: la consegna arriva all'indirizzo che indichi. Supplì, arancini e olive ascolane da dividere come antipasto o come cena.
@@ -31,3 +32,5 @@ Apri il [negozio]({{ '/negozio/' | relative_url }}), aggiungi i piatti al carrel
 - Altre idee a Fonte Nuova: [Panini e schiacciate]({{ '/blog/asporto-a-fonte-nuova/panini-da-asporto-fonte-nuova/' | relative_url }}) · [Hamburger]({{ '/blog/asporto-a-fonte-nuova/hamburger-da-asporto-fonte-nuova/' | relative_url }})
 
 *Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).*
+
+**Tutti gli articoli su fritti e street food:** [Fritti e street food]({{ '/blog/fritti-e-street-food/' | relative_url }}).

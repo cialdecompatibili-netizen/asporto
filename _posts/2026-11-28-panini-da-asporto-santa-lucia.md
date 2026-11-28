@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/panini-e-schiacciate-a-domicilio.webp
 categories:
   - Asporto a Santa Lucia
+  - Panini e schiacciate
 ---
 
 A Santa Lucia l'ordine si fa dal telefono in pochi minuti e si riceve a casa. Panini, schiacciate, tramezzini e toast: per un pranzo veloce o una cena senza pensieri.
@@ -31,3 +32,5 @@ Apri il [negozio]({{ '/negozio/' | relative_url }}), aggiungi i piatti al carrel
 - Altre idee a Santa Lucia: [Pizza]({{ '/blog/asporto-a-santa-lucia/pizza-da-asporto-santa-lucia/' | relative_url }}) · [Kebab]({{ '/blog/asporto-a-santa-lucia/kebab-da-asporto-santa-lucia/' | relative_url }})
 
 *Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).*
+
+**Tutti gli articoli su panini e schiacciate:** [Panini e schiacciate]({{ '/blog/panini-e-schiacciate/' | relative_url }}).

@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/bowl-e-poke-a-domicilio.webp
 categories:
   - Asporto a Fonte Nuova
+  - Bowl e poke
 ---
 
 A Fonte Nuova puoi ordinare da casa, dal lavoro o ritrovarti con gli amici: la consegna arriva all'indirizzo che indichi. Poke e bowl per un pasto leggero e completo, anche da comporre a modo tuo.
@@ -31,3 +32,5 @@ Apri il [negozio]({{ '/negozio/' | relative_url }}), aggiungi i piatti al carrel
 - Altre idee a Fonte Nuova: [Piadine e wrap]({{ '/blog/asporto-a-fonte-nuova/piadine-da-asporto-fonte-nuova/' | relative_url }}) · [Fritti e street food]({{ '/blog/asporto-a-fonte-nuova/fritti-da-asporto-fonte-nuova/' | relative_url }})
 
 *Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).*
+
+**Tutti gli articoli su bowl e poke:** [Bowl e poke]({{ '/blog/bowl-e-poke/' | relative_url }}).

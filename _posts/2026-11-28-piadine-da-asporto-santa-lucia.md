@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/piadine-e-wrap-a-domicilio.webp
 categories:
   - Asporto a Santa Lucia
+  - Piadine e wrap
 ---
 
 A Santa Lucia l'ordine si fa dal telefono in pochi minuti e si riceve a casa. Piadine e wrap salati e dolci, da mangiare con le mani e senza fretta.
@@ -31,3 +32,5 @@ Apri il [negozio]({{ '/negozio/' | relative_url }}), aggiungi i piatti al carrel
 - Altre idee a Santa Lucia: [Hamburger]({{ '/blog/asporto-a-santa-lucia/hamburger-da-asporto-santa-lucia/' | relative_url }}) · [Fritti e street food]({{ '/blog/asporto-a-santa-lucia/fritti-da-asporto-santa-lucia/' | relative_url }})
 
 *Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).*
+
+**Tutti gli articoli su piadine e wrap:** [Piadine e wrap]({{ '/blog/piadine-e-wrap/' | relative_url }}).

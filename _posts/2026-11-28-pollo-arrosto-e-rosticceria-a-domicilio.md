@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/pollo-arrosto-e-rosticceria-a-domicilio.webp
 categories:
   - Cucine a domicilio
+  - Pollo e rosticceria
 ---
 
 Il pollo arrosto con le patate è il piatto che mette tutti d'accordo, intero o in porzioni.
@@ -28,3 +29,5 @@ In due basta il mezzo pollo con patate, in famiglia l'intero. Le alette sono ott
 Vedi tutto il menu: [Pollo e rosticceria]({{ '/negozio/categoria/pollo-rosticceria/' | relative_url }}).
 
 Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).
+
+**Tutti gli articoli su pollo e rosticceria:** [Pollo e rosticceria]({{ '/blog/pollo-e-rosticceria/' | relative_url }}).

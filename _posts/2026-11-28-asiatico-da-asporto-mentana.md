@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/cucina-asiatica-a-domicilio.webp
 categories:
   - Asporto a Mentana
+  - Cucina asiatica
 ---
 
 Se abiti a Mentana o ci lavori, non serve uscire: l'ordine arriva alla tua porta. Gyoza, noodles, bao e ramen per una serata diversa dal solito.
@@ -31,3 +32,5 @@ Apri il [negozio]({{ '/negozio/' | relative_url }}), aggiungi i piatti al carrel
 - Altre idee a Mentana: [Piadine e wrap]({{ '/blog/asporto-a-mentana/piadine-da-asporto-mentana/' | relative_url }}) · [Bowl e poke]({{ '/blog/asporto-a-mentana/poke-da-asporto-mentana/' | relative_url }})
 
 *Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).*
+
+**Tutti gli articoli su cucina asiatica:** [Cucina asiatica]({{ '/blog/cucina-asiatica/' | relative_url }}).

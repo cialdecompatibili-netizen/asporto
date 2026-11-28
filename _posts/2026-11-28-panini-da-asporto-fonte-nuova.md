@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/panini-e-schiacciate-a-domicilio.webp
 categories:
   - Asporto a Fonte Nuova
+  - Panini e schiacciate
 ---
 
 A Fonte Nuova puoi ordinare da casa, dal lavoro o ritrovarti con gli amici: la consegna arriva all'indirizzo che indichi. Panini, schiacciate, tramezzini e toast: per un pranzo veloce o una cena senza pensieri.
@@ -31,3 +32,5 @@ Apri il [negozio]({{ '/negozio/' | relative_url }}), aggiungi i piatti al carrel
 - Altre idee a Fonte Nuova: [Pizza]({{ '/blog/asporto-a-fonte-nuova/pizza-da-asporto-fonte-nuova/' | relative_url }}) · [Kebab]({{ '/blog/asporto-a-fonte-nuova/kebab-da-asporto-fonte-nuova/' | relative_url }})
 
 *Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).*
+
+**Tutti gli articoli su panini e schiacciate:** [Panini e schiacciate]({{ '/blog/panini-e-schiacciate/' | relative_url }}).

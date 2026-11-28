@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/kebab-a-domicilio.webp
 categories:
   - Cucine a domicilio
+  - Kebab
 ---
 
 Il kebab si può mangiare in tanti modi: in piadina, nel panino o come piatto con riso e patatine.
@@ -28,3 +29,5 @@ Per chi non mangia carne c'è il falafel. Chiudi con il baklava.
 Vedi tutto il menu: [Kebab]({{ '/negozio/categoria/kebab/' | relative_url }}).
 
 Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).
+
+**Tutti gli articoli su kebab:** [Kebab]({{ '/blog/kebab/' | relative_url }}).

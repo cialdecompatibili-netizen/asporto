@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/panini-e-schiacciate-a-domicilio.webp
 categories:
   - Asporto a Monterotondo Scalo
+  - Panini e schiacciate
 ---
 
 A Monterotondo Scalo ordini online per la pausa pranzo o per la cena e ricevi all'indirizzo che scegli. Panini, schiacciate, tramezzini e toast: per un pranzo veloce o una cena senza pensieri.
@@ -31,3 +32,5 @@ Apri il [negozio]({{ '/negozio/' | relative_url }}), aggiungi i piatti al carrel
 - Altre idee a Monterotondo Scalo: [Pizza]({{ '/blog/asporto-a-monterotondo-scalo/pizza-da-asporto-monterotondo-scalo/' | relative_url }}) · [Kebab]({{ '/blog/asporto-a-monterotondo-scalo/kebab-da-asporto-monterotondo-scalo/' | relative_url }})
 
 *Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).*
+
+**Tutti gli articoli su panini e schiacciate:** [Panini e schiacciate]({{ '/blog/panini-e-schiacciate/' | relative_url }}).

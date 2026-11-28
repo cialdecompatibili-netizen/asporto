@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/pizza-a-domicilio.webp
 categories:
   - Asporto a Monterotondo Scalo
+  - Pizza
 ---
 
 A Monterotondo Scalo ordini online per la pausa pranzo o per la cena e ricevi all'indirizzo che scegli. La pizza resta la scelta che mette tutti d'accordo, per due o per una tavolata.
@@ -31,3 +32,5 @@ Apri il [negozio]({{ '/negozio/' | relative_url }}), aggiungi i piatti al carrel
 - Altre idee a Monterotondo Scalo: [Piadine e wrap]({{ '/blog/asporto-a-monterotondo-scalo/piadine-da-asporto-monterotondo-scalo/' | relative_url }}) · [Bowl e poke]({{ '/blog/asporto-a-monterotondo-scalo/poke-da-asporto-monterotondo-scalo/' | relative_url }})
 
 *Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).*
+
+**Tutti gli articoli su pizza:** [Pizza]({{ '/blog/pizza/' | relative_url }}).

@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/pizza-a-domicilio.webp
 categories:
   - Asporto a Fonte Nuova
+  - Pizza
 ---
 
 A Fonte Nuova puoi ordinare da casa, dal lavoro o ritrovarti con gli amici: la consegna arriva all'indirizzo che indichi. La pizza resta la scelta che mette tutti d'accordo, per due o per una tavolata.
@@ -31,3 +32,5 @@ Apri il [negozio]({{ '/negozio/' | relative_url }}), aggiungi i piatti al carrel
 - Altre idee a Fonte Nuova: [Piadine e wrap]({{ '/blog/asporto-a-fonte-nuova/piadine-da-asporto-fonte-nuova/' | relative_url }}) · [Bowl e poke]({{ '/blog/asporto-a-fonte-nuova/poke-da-asporto-fonte-nuova/' | relative_url }})
 
 *Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).*
+
+**Tutti gli articoli su pizza:** [Pizza]({{ '/blog/pizza/' | relative_url }}).

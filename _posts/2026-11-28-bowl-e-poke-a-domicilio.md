@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/bowl-e-poke-a-domicilio.webp
 categories:
   - Cucine a domicilio
+  - Bowl e poke
 ---
 
 Il poke è il pasto leggero e completo: riso, proteine, verdure e salse in una sola ciotola.
@@ -28,3 +29,5 @@ Puoi comporre la tua poke scegliendo la taglia. Per il dolce ci sono i mochi.
 Vedi tutto il menu: [Bowl e poke]({{ '/negozio/categoria/bowl-poke/' | relative_url }}).
 
 Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).
+
+**Tutti gli articoli su bowl e poke:** [Bowl e poke]({{ '/blog/bowl-e-poke/' | relative_url }}).

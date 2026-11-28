@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/cucina-italiana-a-domicilio.webp
 categories:
   - Cucine a domicilio
+  - Cucina italiana
 ---
 
 Cotoletta, brasato, tagliata: i secondi della tradizione italiana arrivano a casa pronti.
@@ -28,3 +29,5 @@ Abbina un contorno dalla categoria contorni: verdure grigliate, cicoria o patate
 Vedi tutto il menu: [Cucina italiana]({{ '/negozio/categoria/italiana/' | relative_url }}).
 
 Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).
+
+**Tutti gli articoli su cucina italiana:** [Cucina italiana]({{ '/blog/cucina-italiana/' | relative_url }}).

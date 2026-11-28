@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/hamburger-a-domicilio.webp
 categories:
   - Asporto a Fonte Nuova
+  - Hamburger
 ---
 
 A Fonte Nuova puoi ordinare da casa, dal lavoro o ritrovarti con gli amici: la consegna arriva all'indirizzo che indichi. Dal classico al double cheeseburger, con patatine e anelli di cipolla.
@@ -31,3 +32,5 @@ Apri il [negozio]({{ '/negozio/' | relative_url }}), aggiungi i piatti al carrel
 - Altre idee a Fonte Nuova: [Panini e schiacciate]({{ '/blog/asporto-a-fonte-nuova/panini-da-asporto-fonte-nuova/' | relative_url }}) · [Kebab]({{ '/blog/asporto-a-fonte-nuova/kebab-da-asporto-fonte-nuova/' | relative_url }})
 
 *Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).*
+
+**Tutti gli articoli su hamburger:** [Hamburger]({{ '/blog/hamburger/' | relative_url }}).

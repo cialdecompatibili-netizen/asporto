@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/pollo-arrosto-e-rosticceria-a-domicilio.webp
 categories:
   - Asporto a Santa Lucia
+  - Pollo e rosticceria
 ---
 
 A Santa Lucia l'ordine si fa dal telefono in pochi minuti e si riceve a casa. Pollo arrosto con patate, alette e nuggets: la cena in famiglia più facile.
@@ -31,3 +32,5 @@ Apri il [negozio]({{ '/negozio/' | relative_url }}), aggiungi i piatti al carrel
 - Altre idee a Santa Lucia: [Pizza]({{ '/blog/asporto-a-santa-lucia/pizza-da-asporto-santa-lucia/' | relative_url }}) · [Kebab]({{ '/blog/asporto-a-santa-lucia/kebab-da-asporto-santa-lucia/' | relative_url }})
 
 *Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).*
+
+**Tutti gli articoli su pollo e rosticceria:** [Pollo e rosticceria]({{ '/blog/pollo-e-rosticceria/' | relative_url }}).

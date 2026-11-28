@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/panini-e-schiacciate-a-domicilio.webp
 categories:
   - Cucine a domicilio
+  - Panini e schiacciate
 ---
 
 Una schiacciata farcita o un panino ben fatto risolvono pranzo e cena in cinque minuti.
@@ -28,3 +29,5 @@ Le schiacciate sono più croccanti e sostanziose, i panini più classici. Trovi 
 Vedi tutto il menu: [Panini e schiacciate]({{ '/negozio/categoria/schiacciate/' | relative_url }}).
 
 Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).
+
+**Tutti gli articoli su panini e schiacciate:** [Panini e schiacciate]({{ '/blog/panini-e-schiacciate/' | relative_url }}).

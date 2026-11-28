@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/pollo-arrosto-e-rosticceria-a-domicilio.webp
 categories:
   - Asporto a Tor Lupara
+  - Pollo e rosticceria
 ---
 
 A Tor Lupara basta un ordine online per avere tutto a casa, senza spostare la macchina. Pollo arrosto con patate, alette e nuggets: la cena in famiglia più facile.
@@ -31,3 +32,5 @@ Apri il [negozio]({{ '/negozio/' | relative_url }}), aggiungi i piatti al carrel
 - Altre idee a Tor Lupara: [Pizza]({{ '/blog/asporto-a-tor-lupara/pizza-da-asporto-tor-lupara/' | relative_url }}) · [Kebab]({{ '/blog/asporto-a-tor-lupara/kebab-da-asporto-tor-lupara/' | relative_url }})
 
 *Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).*
+
+**Tutti gli articoli su pollo e rosticceria:** [Pollo e rosticceria]({{ '/blog/pollo-e-rosticceria/' | relative_url }}).

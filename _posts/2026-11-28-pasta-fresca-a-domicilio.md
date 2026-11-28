@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/pasta-fresca-a-domicilio.webp
 categories:
   - Cucine a domicilio
+  - Pasta fresca
 ---
 
 Se preferisci cucinare ma non fare la pasta, qui trovi pasta fresca e sughi pronti.
@@ -28,3 +29,5 @@ Abbina la pasta a un sugo in vasetto e hai la cena pronta in pochi minuti.
 Vedi tutto il menu: [Pasta fresca]({{ '/negozio/categoria/pasta-fresca/' | relative_url }}).
 
 Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).
+
+**Tutti gli articoli su pasta fresca:** [Pasta fresca]({{ '/blog/pasta-fresca/' | relative_url }}).

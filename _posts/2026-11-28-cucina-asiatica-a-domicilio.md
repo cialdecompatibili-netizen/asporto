@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/cucina-asiatica-a-domicilio.webp
 categories:
   - Cucine a domicilio
+  - Cucina asiatica
 ---
 
 Per una serata diversa: gyoza, noodles, bao e ramen arrivano a casa pronti da mangiare.
@@ -28,3 +29,5 @@ Un buon assaggio è iniziare con gyoza e involtini, poi un piatto unico come i n
 Vedi tutto il menu: [Cucina asiatica]({{ '/negozio/categoria/asiatico/' | relative_url }}).
 
 Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).
+
+**Tutti gli articoli su cucina asiatica:** [Cucina asiatica]({{ '/blog/cucina-asiatica/' | relative_url }}).

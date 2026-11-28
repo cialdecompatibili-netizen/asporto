@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/bowl-e-poke-a-domicilio.webp
 categories:
   - Asporto a Mentana
+  - Bowl e poke
 ---
 
 Se abiti a Mentana o ci lavori, non serve uscire: l'ordine arriva alla tua porta. Poke e bowl per un pasto leggero e completo, anche da comporre a modo tuo.
@@ -31,3 +32,5 @@ Apri il [negozio]({{ '/negozio/' | relative_url }}), aggiungi i piatti al carrel
 - Altre idee a Mentana: [Piadine e wrap]({{ '/blog/asporto-a-mentana/piadine-da-asporto-mentana/' | relative_url }}) · [Fritti e street food]({{ '/blog/asporto-a-mentana/fritti-da-asporto-mentana/' | relative_url }})
 
 *Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).*
+
+**Tutti gli articoli su bowl e poke:** [Bowl e poke]({{ '/blog/bowl-e-poke/' | relative_url }}).

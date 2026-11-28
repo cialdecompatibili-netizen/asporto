@@ -10,6 +10,7 @@ header:
   teaser: /assets/images/blog/cucina-asiatica-a-domicilio.webp
 categories:
   - Asporto a Monterotondo
+  - Cucina asiatica
 ---
 
 A Monterotondo scegli dal telefono e ricevi a casa, senza giri tra i locali. Gyoza, noodles, bao e ramen per una serata diversa dal solito.
@@ -31,3 +32,5 @@ Apri il [negozio]({{ '/negozio/' | relative_url }}), aggiungi i piatti al carrel
 - Altre idee a Monterotondo: [Piadine e wrap]({{ '/blog/asporto-a-monterotondo/piadine-da-asporto-monterotondo/' | relative_url }}) · [Bowl e poke]({{ '/blog/asporto-a-monterotondo/poke-da-asporto-monterotondo/' | relative_url }})
 
 *Consegniamo a Mentana, Tor Lupara, Fonte Nuova e Santa Lucia (CAP 00013), a Monterotondo e Monterotondo Scalo (CAP 00015).*
+
+**Tutti gli articoli su cucina asiatica:** [Cucina asiatica]({{ '/blog/cucina-asiatica/' | relative_url }}).
