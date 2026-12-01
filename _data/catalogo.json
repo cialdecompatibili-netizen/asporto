@@ -9681,6 +9681,196 @@
           "descrizione_completa": "Thin and delicate fresh egg pasta tagliolini.\nGood in broth or with a light sauce, butter and lemon."
         }
       }
+    },
+    {
+      "tipo": "fisico",
+      "id": "pesto-alla-genovese-vasetto",
+      "nome": "Pesto alla genovese vasetto",
+      "categoria": "pasta-fresca",
+      "prezzo_centesimi": 45000,
+      "descrizione": "Pesto di basilico fresco, olio e parmigiano in vasetto, pronto da condire.",
+      "descrizione_completa": "Pesto di basilico fresco con olio extravergine, pinoli e parmigiano.\nBasta scaldarlo con un cucchiaio di acqua di cottura sulla pasta fresca.",
+      "immagine": "assets/images/prodotti/pesto-alla-genovese-vasetto.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Genoese pesto jar",
+          "descrizione": "Fresh basil, olive oil and parmesan pesto in a jar, ready to toss with pasta.",
+          "descrizione_completa": "Fresh basil pesto with extra virgin olive oil, pine nuts and parmesan.\nJust loosen it with a spoon of pasta water over fresh pasta."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "sugo-all-amatriciana-vasetto",
+      "nome": "Sugo all'amatriciana vasetto",
+      "categoria": "pasta-fresca",
+      "prezzo_centesimi": 45000,
+      "descrizione": "Sugo di pomodoro con guanciale e pecorino, pronto in vasetto.",
+      "descrizione_completa": "Sugo all'amatriciana con pomodoro, guanciale e pecorino romano.\nSi scalda in padella e si manteca con la pasta.",
+      "immagine": "assets/images/prodotti/sugo-all-amatriciana-vasetto.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Amatriciana sauce jar",
+          "descrizione": "Tomato sauce with guanciale and pecorino, ready in a jar.",
+          "descrizione_completa": "Amatriciana sauce with tomato, guanciale and pecorino romano.\nHeat it in a pan and toss it with the pasta."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "sugo-all-arrabbiata-vasetto",
+      "nome": "Sugo all'arrabbiata vasetto",
+      "categoria": "pasta-fresca",
+      "prezzo_centesimi": 40000,
+      "descrizione": "Sugo di pomodoro piccante con aglio e peperoncino, pronto in vasetto.",
+      "descrizione_completa": "Sugo all'arrabbiata con pomodoro, aglio e peperoncino.\nPiccante al punto giusto, ottimo su penne e tagliolini.",
+      "immagine": "assets/images/prodotti/sugo-all-arrabbiata-vasetto.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Arrabbiata sauce jar",
+          "descrizione": "Spicy tomato sauce with garlic and chili, ready in a jar.",
+          "descrizione_completa": "Arrabbiata sauce with tomato, garlic and chili.\nJust spicy enough, great on penne and tagliolini."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "sugo-ai-funghi-porcini-vasetto",
+      "nome": "Sugo ai funghi porcini vasetto",
+      "categoria": "pasta-fresca",
+      "prezzo_centesimi": 50000,
+      "descrizione": "Sugo cremoso di funghi porcini, pronto in vasetto.",
+      "descrizione_completa": "Sugo di funghi porcini con un tocco di panna e prezzemolo.\nPerfetto su tagliatelle, pappardelle e ravioli.",
+      "immagine": "assets/images/prodotti/sugo-ai-funghi-porcini-vasetto.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Porcini mushroom sauce jar",
+          "descrizione": "Creamy porcini mushroom sauce, ready in a jar.",
+          "descrizione_completa": "Porcini mushroom sauce with a touch of cream and parsley.\nPerfect on tagliatelle, pappardelle and ravioli."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "sugo-al-salmone-vasetto",
+      "nome": "Sugo al salmone vasetto",
+      "categoria": "pasta-fresca",
+      "prezzo_centesimi": 50000,
+      "descrizione": "Sugo rosa di salmone e panna, pronto in vasetto.",
+      "descrizione_completa": "Sugo di salmone con panna e un tocco di pomodoro.\nOttimo su tagliolini e ravioli di pesce.",
+      "immagine": "assets/images/prodotti/sugo-al-salmone-vasetto.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Salmon sauce jar",
+          "descrizione": "Pink salmon and cream sauce, ready in a jar.",
+          "descrizione_completa": "Salmon sauce with cream and a touch of tomato.\nGreat on tagliolini and fish ravioli."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "tonnarelli-all-uovo",
+      "nome": "Tonnarelli all'uovo",
+      "categoria": "pasta-fresca",
+      "prezzo_centesimi": 55000,
+      "descrizione": "Tonnarelli di pasta fresca all'uovo, classici della cucina romana.",
+      "descrizione_completa": "Tonnarelli di pasta fresca all'uovo, spessi e porosi.\nIdeali con cacio e pepe, carbonara o amatriciana.",
+      "immagine": "assets/images/prodotti/tonnarelli-all-uovo.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Egg tonnarelli",
+          "descrizione": "Fresh egg pasta tonnarelli, a Roman classic.",
+          "descrizione_completa": "Thick, porous fresh egg tonnarelli.\nIdeal with cacio e pepe, carbonara or amatriciana."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "maltagliati-all-uovo",
+      "nome": "Maltagliati all'uovo",
+      "categoria": "pasta-fresca",
+      "prezzo_centesimi": 50000,
+      "descrizione": "Maltagliati di pasta fresca all'uovo, per zuppe e sughi rustici.",
+      "descrizione_completa": "Maltagliati di pasta fresca all'uovo, tagliati a mano in forme irregolari.\nOttimi con fagioli, ceci o ragu'.",
+      "immagine": "assets/images/prodotti/maltagliati-all-uovo.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Egg maltagliati",
+          "descrizione": "Fresh egg maltagliati, for soups and rustic sauces.",
+          "descrizione_completa": "Hand-cut fresh egg maltagliati in irregular shapes.\nGreat with beans, chickpeas or ragu."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "gnocchi-di-ricotta",
+      "nome": "Gnocchi di ricotta",
+      "categoria": "pasta-fresca",
+      "prezzo_centesimi": 60000,
+      "descrizione": "Gnocchi freschi di ricotta, morbidi e veloci da cuocere.",
+      "descrizione_completa": "Gnocchi freschi di ricotta, morbidi e leggeri.\nCuociono in pochi minuti, ottimi con burro e salvia o pomodoro.",
+      "immagine": "assets/images/prodotti/gnocchi-di-ricotta.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Ricotta gnocchi",
+          "descrizione": "Fresh ricotta gnocchi, soft and quick to cook.",
+          "descrizione_completa": "Fresh ricotta gnocchi, soft and light.\nThey cook in minutes, great with butter and sage or tomato."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "gnocchi-di-zucca",
+      "nome": "Gnocchi di zucca",
+      "categoria": "pasta-fresca",
+      "prezzo_centesimi": 60000,
+      "descrizione": "Gnocchi freschi di zucca, dolci e morbidi.",
+      "descrizione_completa": "Gnocchi freschi di zucca dal colore arancio e dal gusto delicato.\nBuoni con burro e salvia o gorgonzola.",
+      "immagine": "assets/images/prodotti/gnocchi-di-zucca.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Pumpkin gnocchi",
+          "descrizione": "Fresh pumpkin gnocchi, sweet and soft.",
+          "descrizione_completa": "Fresh pumpkin gnocchi with an orange color and delicate taste.\nGood with butter and sage or gorgonzola."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "sfoglia-fresca-per-lasagne",
+      "nome": "Sfoglia fresca per lasagne",
+      "categoria": "pasta-fresca",
+      "prezzo_centesimi": 50000,
+      "descrizione": "Sfoglia fresca all'uovo in fogli, pronta per le tue lasagne.",
+      "descrizione_completa": "Fogli di sfoglia fresca all'uovo per lasagne e cannelloni.\nNon serve precuocerla.",
+      "immagine": "assets/images/prodotti/sfoglia-fresca-per-lasagne.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Fresh lasagna sheets",
+          "descrizione": "Fresh egg pasta sheets, ready for your lasagna.",
+          "descrizione_completa": "Fresh egg pasta sheets for lasagna and cannelloni.\nNo pre-boiling needed."
+        }
+      }
     }
   ],
   "_nota_pers": "ingredienti[]: {n, a:[allergeni], fisso:true = non rimovibile}; extra[]: {n, p:centesimi, a:[allergeni]}. Allergeni indicativi, da verificare con la cucina."
