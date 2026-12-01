@@ -9269,6 +9269,418 @@
           "descrizione_completa": "Dark chocolate mousse in a cup."
         }
       }
+    },
+    {
+      "tipo": "fisico",
+      "id": "ravioli-di-carne",
+      "nome": "Ravioli di carne",
+      "categoria": "pasta-fresca",
+      "prezzo_centesimi": 700,
+      "descrizione": "Pasta fresca all'uovo ripiena di carne, da cuocere a casa in pochi minuti.",
+      "descrizione_completa": "Ravioli di pasta fresca all'uovo con ripieno di carne.\nOttimi con burro e salvia o con il nostro ragu' in vasetto.",
+      "immagine": "assets/images/prodotti/ravioli-di-carne.webp",
+      "icona": "",
+      "visibile": true,
+      "ingredienti": [
+        {
+          "n": "Pasta fresca all'uovo",
+          "a": [
+            "glutine",
+            "uova"
+          ]
+        },
+        {
+          "n": "Ripieno di carne",
+          "a": []
+        }
+      ],
+      "tr": {
+        "en": {
+          "nome": "Meat ravioli",
+          "descrizione": "Fresh egg pasta ravioli filled with meat, ready to cook at home in a few minutes.",
+          "descrizione_completa": "Fresh egg pasta ravioli with a meat filling.\nGreat with butter and sage or with our ragu in a jar."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "ravioloni-ricotta-e-funghi-porcini",
+      "nome": "Ravioloni ricotta e funghi porcini",
+      "categoria": "pasta-fresca",
+      "prezzo_centesimi": 850,
+      "descrizione": "Grandi ravioli di pasta fresca all'uovo ripieni di ricotta e funghi porcini.",
+      "descrizione_completa": "Ravioloni di pasta fresca all'uovo con ripieno di ricotta e funghi porcini.\nBasta un filo di burro e salvia o un po' di olio e parmigiano.",
+      "immagine": "assets/images/prodotti/ravioloni-ricotta-e-funghi-porcini.webp",
+      "icona": "",
+      "visibile": true,
+      "ingredienti": [
+        {
+          "n": "Pasta fresca all'uovo",
+          "a": [
+            "glutine",
+            "uova"
+          ]
+        },
+        {
+          "n": "Ricotta",
+          "a": [
+            "latte"
+          ]
+        },
+        {
+          "n": "Funghi porcini",
+          "a": []
+        }
+      ],
+      "tr": {
+        "en": {
+          "nome": "Ricotta and porcini mushroom ravioloni",
+          "descrizione": "Large fresh egg pasta ravioli filled with ricotta and porcini mushrooms.",
+          "descrizione_completa": "Large fresh egg pasta ravioloni filled with ricotta and porcini mushrooms.\nJust add a little butter and sage, or olive oil and parmesan."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "ravioli-burrata-e-tartufo",
+      "nome": "Ravioli burrata e tartufo",
+      "categoria": "pasta-fresca",
+      "prezzo_centesimi": 850,
+      "descrizione": "Pasta fresca all'uovo ripiena di burrata e tartufo, un primo di grande effetto.",
+      "descrizione_completa": "Ravioli di pasta fresca all'uovo con ripieno di burrata e tartufo.\nDa condire con burro fuso o una crema leggera.",
+      "immagine": "assets/images/prodotti/ravioli-burrata-e-tartufo.webp",
+      "icona": "",
+      "visibile": true,
+      "ingredienti": [
+        {
+          "n": "Pasta fresca all'uovo",
+          "a": [
+            "glutine",
+            "uova"
+          ]
+        },
+        {
+          "n": "Burrata",
+          "a": [
+            "latte"
+          ]
+        },
+        {
+          "n": "Tartufo",
+          "a": []
+        }
+      ],
+      "tr": {
+        "en": {
+          "nome": "Burrata and truffle ravioli",
+          "descrizione": "Fresh egg pasta ravioli filled with burrata and truffle.",
+          "descrizione_completa": "Fresh egg pasta ravioli with a burrata and truffle filling.\nBest with melted butter or a light cream sauce."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "ravioli-di-zucca",
+      "nome": "Ravioli di zucca",
+      "categoria": "pasta-fresca",
+      "prezzo_centesimi": 750,
+      "descrizione": "Pasta fresca all'uovo ripiena di zucca, dolce e morbida, perfetta d'inverno.",
+      "descrizione_completa": "Ravioli di pasta fresca all'uovo con ripieno di zucca e parmigiano.\nBuoni con burro e salvia.",
+      "immagine": "assets/images/prodotti/ravioli-di-zucca.webp",
+      "icona": "",
+      "visibile": true,
+      "ingredienti": [
+        {
+          "n": "Pasta fresca all'uovo",
+          "a": [
+            "glutine",
+            "uova"
+          ]
+        },
+        {
+          "n": "Zucca",
+          "a": []
+        },
+        {
+          "n": "Parmigiano Reggiano",
+          "a": [
+            "latte"
+          ]
+        }
+      ],
+      "tr": {
+        "en": {
+          "nome": "Pumpkin ravioli",
+          "descrizione": "Fresh egg pasta ravioli filled with pumpkin, soft and sweet, perfect in winter.",
+          "descrizione_completa": "Fresh egg pasta ravioli with a pumpkin and parmesan filling.\nDelicious with butter and sage."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "ravioli-gorgonzola-e-pera",
+      "nome": "Ravioli gorgonzola e pera",
+      "categoria": "pasta-fresca",
+      "prezzo_centesimi": 750,
+      "descrizione": "Pasta fresca all'uovo ripiena di gorgonzola e pera, un abbinamento classico.",
+      "descrizione_completa": "Ravioli di pasta fresca all'uovo con ripieno di gorgonzola e pera.\nDa provare con burro e noci o con un filo di panna.",
+      "immagine": "assets/images/prodotti/ravioli-gorgonzola-e-pera.webp",
+      "icona": "",
+      "visibile": true,
+      "ingredienti": [
+        {
+          "n": "Pasta fresca all'uovo",
+          "a": [
+            "glutine",
+            "uova"
+          ]
+        },
+        {
+          "n": "Gorgonzola",
+          "a": [
+            "latte"
+          ]
+        },
+        {
+          "n": "Pera",
+          "a": []
+        }
+      ],
+      "tr": {
+        "en": {
+          "nome": "Gorgonzola and pear ravioli",
+          "descrizione": "Fresh egg pasta ravioli filled with gorgonzola and pear, a classic pairing.",
+          "descrizione_completa": "Fresh egg pasta ravioli with a gorgonzola and pear filling.\nTry them with butter and walnuts or a little cream."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "ravioli-salmone-e-ricotta",
+      "nome": "Ravioli salmone e ricotta",
+      "categoria": "pasta-fresca",
+      "prezzo_centesimi": 800,
+      "descrizione": "Pasta fresca all'uovo ripiena di salmone e ricotta, delicata e saporita.",
+      "descrizione_completa": "Ravioli di pasta fresca all'uovo con ripieno di salmone e ricotta.\nOttimi con burro e erba cipollina o con un sugo leggero di pomodoro.",
+      "immagine": "assets/images/prodotti/ravioli-salmone-e-ricotta.webp",
+      "icona": "",
+      "visibile": true,
+      "ingredienti": [
+        {
+          "n": "Pasta fresca all'uovo",
+          "a": [
+            "glutine",
+            "uova"
+          ]
+        },
+        {
+          "n": "Salmone",
+          "a": [
+            "pesce"
+          ]
+        },
+        {
+          "n": "Ricotta",
+          "a": [
+            "latte"
+          ]
+        }
+      ],
+      "tr": {
+        "en": {
+          "nome": "Salmon and ricotta ravioli",
+          "descrizione": "Fresh egg pasta ravioli filled with salmon and ricotta, delicate and tasty.",
+          "descrizione_completa": "Fresh egg pasta ravioli with a salmon and ricotta filling.\nGreat with butter and chives or a light tomato sauce."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "tortellini-al-prosciutto-crudo",
+      "nome": "Tortellini al prosciutto crudo",
+      "categoria": "pasta-fresca",
+      "prezzo_centesimi": 800,
+      "descrizione": "Tortellini di pasta fresca con ripieno di prosciutto crudo, ottimi in brodo o con panna.",
+      "descrizione_completa": "Tortellini di pasta fresca all'uovo con ripieno di prosciutto crudo.\nSi cuociono in pochi minuti, in brodo o con panna.",
+      "immagine": "assets/images/prodotti/tortellini-al-prosciutto-crudo.webp",
+      "icona": "",
+      "visibile": true,
+      "ingredienti": [
+        {
+          "n": "Pasta fresca all'uovo",
+          "a": [
+            "glutine",
+            "uova"
+          ]
+        },
+        {
+          "n": "Ripieno di prosciutto crudo",
+          "a": []
+        }
+      ],
+      "tr": {
+        "en": {
+          "nome": "Cured ham tortellini",
+          "descrizione": "Fresh pasta tortellini with a cured ham filling, great in broth or with cream.",
+          "descrizione_completa": "Fresh egg pasta tortellini with a cured ham filling.\nReady in a few minutes, in broth or with cream."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "cappelletti-classici",
+      "nome": "Cappelletti classici",
+      "categoria": "pasta-fresca",
+      "prezzo_centesimi": 700,
+      "descrizione": "Cappelletti di pasta fresca all'uovo con ripieno classico, da cuocere in brodo o asciutti.",
+      "descrizione_completa": "Cappelletti di pasta fresca all'uovo, simili ai tortellini ma piu' chiusi.\nOttimi in brodo, come vuole la tradizione, o asciutti con burro e parmigiano.",
+      "immagine": "assets/images/prodotti/cappelletti-classici.webp",
+      "icona": "",
+      "visibile": true,
+      "ingredienti": [
+        {
+          "n": "Pasta fresca all'uovo",
+          "a": [
+            "glutine",
+            "uova"
+          ]
+        },
+        {
+          "n": "Ripieno classico",
+          "a": [
+            "latte"
+          ]
+        }
+      ],
+      "tr": {
+        "en": {
+          "nome": "Classic cappelletti",
+          "descrizione": "Fresh egg pasta cappelletti with a classic filling, for broth or served dry.",
+          "descrizione_completa": "Fresh egg pasta cappelletti, similar to tortellini but more closed.\nGreat in broth, as tradition goes, or dry with butter and parmesan."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "agnolotti-di-carne",
+      "nome": "Agnolotti di carne",
+      "categoria": "pasta-fresca",
+      "prezzo_centesimi": 700,
+      "descrizione": "Agnolotti di pasta fresca all'uovo con ripieno di carne, a forma di mezzaluna.",
+      "descrizione_completa": "Agnolotti di pasta fresca all'uovo con ripieno di carne e parmigiano.\nBuoni con burro e salvia o con il nostro ragu' in vasetto.",
+      "immagine": "assets/images/prodotti/agnolotti-di-carne.webp",
+      "icona": "",
+      "visibile": true,
+      "ingredienti": [
+        {
+          "n": "Pasta fresca all'uovo",
+          "a": [
+            "glutine",
+            "uova"
+          ]
+        },
+        {
+          "n": "Ripieno di carne",
+          "a": []
+        },
+        {
+          "n": "Parmigiano Reggiano",
+          "a": [
+            "latte"
+          ]
+        }
+      ],
+      "tr": {
+        "en": {
+          "nome": "Meat agnolotti",
+          "descrizione": "Fresh egg pasta half-moon agnolotti with a meat filling.",
+          "descrizione_completa": "Fresh egg pasta agnolotti with a meat and parmesan filling.\nGood with butter and sage or with our ragu in a jar."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "fettuccine-all-uovo",
+      "nome": "Fettuccine all'uovo",
+      "categoria": "pasta-fresca",
+      "prezzo_centesimi": 550,
+      "descrizione": "Fettuccine di pasta fresca all'uovo, pronte in pochi minuti.",
+      "descrizione_completa": "Fettuccine di pasta fresca all'uovo, un classico della cucina romana.\nPerfette con il ragu' in vasetto o con burro e parmigiano.",
+      "immagine": "assets/images/prodotti/fettuccine-all-uovo.webp",
+      "icona": "",
+      "visibile": true,
+      "ingredienti": [
+        {
+          "n": "Pasta fresca all'uovo",
+          "a": [
+            "glutine",
+            "uova"
+          ]
+        }
+      ],
+      "tr": {
+        "en": {
+          "nome": "Egg fettuccine",
+          "descrizione": "Fresh egg pasta fettuccine, ready in a few minutes.",
+          "descrizione_completa": "Fresh egg pasta fettuccine, a classic of Roman cuisine.\nPerfect with our ragu in a jar or with butter and parmesan."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "pappardelle-all-uovo",
+      "nome": "Pappardelle all'uovo",
+      "categoria": "pasta-fresca",
+      "prezzo_centesimi": 550,
+      "descrizione": "Pappardelle larghe di pasta fresca all'uovo, ideali con ragu' e sughi di carne.",
+      "descrizione_completa": "Pappardelle di pasta fresca all'uovo, larghe e ruvide.\nIdeali con il ragu' in vasetto o con i funghi porcini.",
+      "immagine": "assets/images/prodotti/pappardelle-all-uovo.webp",
+      "icona": "",
+      "visibile": true,
+      "ingredienti": [
+        {
+          "n": "Pasta fresca all'uovo",
+          "a": [
+            "glutine",
+            "uova"
+          ]
+        }
+      ],
+      "tr": {
+        "en": {
+          "nome": "Egg pappardelle",
+          "descrizione": "Wide fresh egg pasta pappardelle, ideal with ragu and meat sauces.",
+          "descrizione_completa": "Wide, rough fresh egg pasta pappardelle.\nIdeal with our ragu in a jar or with porcini mushrooms."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "tagliolini-all-uovo",
+      "nome": "Tagliolini all'uovo",
+      "categoria": "pasta-fresca",
+      "prezzo_centesimi": 550,
+      "descrizione": "Tagliolini sottili di pasta fresca all'uovo, si cuociono in un minuto o due.",
+      "descrizione_completa": "Tagliolini di pasta fresca all'uovo, sottili e delicati.\nBuoni in brodo o con un sugo leggero, burro e limone.",
+      "immagine": "assets/images/prodotti/tagliolini-all-uovo.webp",
+      "icona": "",
+      "visibile": true,
+      "ingredienti": [
+        {
+          "n": "Pasta fresca all'uovo",
+          "a": [
+            "glutine",
+            "uova"
+          ]
+        }
+      ],
+      "tr": {
+        "en": {
+          "nome": "Egg tagliolini",
+          "descrizione": "Thin fresh egg pasta tagliolini, cooked in just a minute or two.",
+          "descrizione_completa": "Thin and delicate fresh egg pasta tagliolini.\nGood in broth or with a light sauce, butter and lemon."
+        }
+      }
     }
   ],
   "_nota_pers": "ingredienti[]: {n, a:[allergeni], fisso:true = non rimovibile}; extra[]: {n, p:centesimi, a:[allergeni]}. Allergeni indicativi, da verificare con la cucina."
