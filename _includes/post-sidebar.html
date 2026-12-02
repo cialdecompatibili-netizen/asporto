@@ -17,7 +17,7 @@ Gli stili stanno qui dentro in <style> con !important perche' devono vincere sul
 .has-postside .page__related .archive__item-title{grid-area:title;margin:0 !important;padding:1.1rem 1.3rem 0}
 .has-postside .page__related .page__meta{grid-area:meta;margin:0 !important;padding:.3rem 1.3rem 0}
 .has-postside .page__related .archive__item-excerpt{grid-area:exc;margin:0 !important;padding:.5rem 1.3rem 1.1rem}
-.ps{flex:0 0 300px;width:300px;position:sticky;top:5.5rem;display:flex;flex-direction:column;gap:1.1rem;font-family:'Inter',system-ui,sans-serif;color:#141414}
+.ps{margin-top:1.6rem;flex:0 0 300px;width:300px;position:sticky;top:5.5rem;display:flex;flex-direction:column;gap:1.1rem;font-family:'Inter',system-ui,sans-serif;color:#141414}
 .ps *{box-sizing:border-box}
 .ps-card{background:#fff;border:1px solid #e9e3d9;border-radius:18px;padding:1.2rem 1.25rem}
 .ps-card h2{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:1.15rem;line-height:1.3;margin:0 0 .8rem;padding:0;border:0}
@@ -57,7 +57,7 @@ Gli stili stanno qui dentro in <style> con !important perche' devono vincere sul
 </style>
 {%- assign sb = site.data.sidebar -%}
 <aside class="ps" aria-label="Barra laterale">
-  <button type="button" class="ps-search" onclick="var t=document.querySelector('.search__toggle');if(t){t.click();}">Cerca nel Blog <span aria-hidden="true">&#128269;</span></button>
+  {%- comment -%} Il bottone Cerca sta in _includes/sidebar.html (sopra la foto autore). {%- endcomment -%}
   {%- if sb.foto != blank %}
   <section class="ps-card ps-about">
     <img src="{{ sb.foto | relative_url }}" alt="{{ sb.titolo | escape }}" loading="lazy">
