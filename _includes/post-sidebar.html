@@ -68,13 +68,4 @@ Gli stili stanno qui dentro in <style> con !important perche' devono vincere sul
     </div>
   </section>
   {%- endif %}
-  {%- assign fe = site.data.feste -%}
-  {%- if fe and fe.size > 0 %}
-  <section class="ps-card ps-feste">
-    <h2>Feste ed eventi: su ordinazione</h2>
-    <p>Per tutte le festività e gli eventi si ordina in anticipo. Scegli l’occasione e scrivici per confermare data e orario.</p>
-    <div class="ps-pills">{% for f in fe %}<a class="ps-pill" href="{{ f.url | relative_url }}">{{ f.nome }}</a>{% endfor %}</div>
-    <a class="ps-link" href="{{ '/blog/feste-ed-eventi/' | relative_url }}">Tutte le feste</a><a class="ps-link" href="{{ '/contatti/' | relative_url }}">Scrivici</a>
-  </section>
-  {%- endif %}
 </aside>
