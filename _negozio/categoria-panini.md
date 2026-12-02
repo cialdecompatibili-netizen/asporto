@@ -1,8 +1,9 @@
 ---
 layout: negozio-categoria
 title: "Panini"
+seo_title: "Panini da asporto"
 cid: panini
 permalink: /negozio/categoria/panini/
-description: "Schiacciate e panini farciti da asporto e consegna a domicilio."
+description: "Stai cercando panini da asporto a Monterotondo, Fonte Nuova, Mentana e Santa Lucia? Sei nel posto giusto! Scopri panini e schiacciate. Consegna a domicilio."
 ref: shop-cat-panini
 ---

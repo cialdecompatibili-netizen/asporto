@@ -1,9 +1,10 @@
 ---
 layout: negozio-categoria
 title: "Sandwiches"
+seo_title: "Takeaway sandwiches"
 cid: panini
 permalink: /en/shop/category/sandwiches/
-description: "Schiacciata and filled sandwiches, takeaway and home delivery."
+description: "Looking for takeaway sandwiches in Monterotondo, Fonte Nuova, Mentana and Santa Lucia? You're in the right place! Home delivery."
 lang: en
 locale: en
 ref: shop-cat-panini

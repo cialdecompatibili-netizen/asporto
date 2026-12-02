@@ -1,8 +1,9 @@
 ---
 layout: negozio-categoria
 title: "Hamburger"
+seo_title: "Hamburger da asporto"
 cid: hamburger
 permalink: /negozio/categoria/hamburger/
-description: "Hamburger da asporto e consegna a domicilio."
+description: "Stai cercando hamburger da asporto a Monterotondo, Fonte Nuova, Mentana e Santa Lucia? Sei nel posto giusto! Scopri i nostri burger. Consegna a domicilio."
 ref: shop-cat-hamburger
 ---

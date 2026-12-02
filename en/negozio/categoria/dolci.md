@@ -1,9 +1,10 @@
 ---
 layout: negozio-categoria
 title: "Desserts"
+seo_title: "Takeaway desserts"
 cid: dolci
 permalink: /en/shop/category/desserts/
-description: "Spoon and baked desserts, with home delivery."
+description: "Looking for takeaway desserts in Monterotondo, Fonte Nuova, Mentana and Santa Lucia? You're in the right place! Home delivery."
 lang: en
 locale: en
 ref: shop-cat-dolci

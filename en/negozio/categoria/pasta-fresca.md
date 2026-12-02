@@ -1,9 +1,10 @@
 ---
 layout: negozio-categoria
 title: "Fresh pasta"
+seo_title: "Takeaway fresh pasta"
 cid: pasta-fresca
 permalink: /en/shop/category/fresh-pasta/
-description: "Fresh and filled pasta to cook at home, with home delivery."
+description: "Looking for takeaway fresh pasta in Monterotondo, Fonte Nuova, Mentana and Santa Lucia? You're in the right place! Home delivery."
 lang: en
 locale: en
 ref: shop-cat-pasta-fresca
